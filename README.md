@@ -1,9 +1,8 @@
-# Habte - Personal Finance (ሀብቴ) 📱💰
+# Harun - Personal Finance (ሀብቴ) 📱💰
 
-Habte (ሀብቴ) is a premium, secure, and highly automated personal finance tracker built specifically for the Ethiopian market. It leverages native Android capabilities to provide seamless synchronization with Telebirr and other local financial services via SMS parsing, all while maintaining absolute data privacy.
+Harun (ሀሩን) is a premium, secure, and highly automated personal finance tracker built specifically for the Ethiopian market. It leverages native Android capabilities to provide seamless synchronization with Telebirr and other local financial services via SMS parsing, all while maintaining absolute data privacy.
 
 ---
-
 ## ✨ Key Features
 
 ### 🚀 Automated Transaction Sync
@@ -72,4 +71,4 @@ Contributions are welcome! If you have suggestions for new SMS parsers for Ethio
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
-*Created by [Fitsumhub](https://github.com/fitsumhub)*
+*Created by [Fitsumhub](https://github.com/Harun-zaqx)*
