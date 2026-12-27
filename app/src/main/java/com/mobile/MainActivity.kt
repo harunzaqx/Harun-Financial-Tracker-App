@@ -66,6 +66,7 @@ class MainActivity : AppCompatActivity() {
         super.onNewIntent(intent)
         handleNotificationTap(intent)
     }
+    private var lastBackPressTime: Long = 0L
 
     override fun onResume() {
         super.onResume()
@@ -82,6 +83,22 @@ class MainActivity : AppCompatActivity() {
         // Installed before anything else can run, so nothing that follows in this
         // method is a gap in coverage.
         CrashReporter.install(this)
+                onBackPressedDispatcher.addCallback(this, object : androidx.activity.OnBackPressedCallback(true) {
+            override fun handleOnBackPressed() {
+                val now = System.currentTimeMillis()
+                if (now - lastBackPressTime < 2000L) {
+                    finishAndRemoveTask()
+                } else {
+                    lastBackPressTime = now
+                    Toast.makeText(
+                        this@MainActivity,
+                        "Press back again to lock & exit",
+                        Toast.LENGTH_SHORT
+                    ).show()
+                }
+            }
+        })
+
         enableEdgeToEdge()
         SettingsRepository.init(this)
         FinanceRepository.init(this)
