@@ -1,4 +1,4 @@
-# Harun - Personal Finance (ሀብቴ) 📱💰
+# Harun - Personal Finance (ሀሩን) 📱💰
 
 Harun (ሀሩን) is a premium, secure, and highly automated personal finance tracker built specifically for the Ethiopian market. It leverages native Android capabilities to provide seamless synchronization with Telebirr and other local financial services via SMS parsing, all while maintaining absolute data privacy.
 
