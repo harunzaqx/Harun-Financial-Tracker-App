@@ -1135,7 +1135,7 @@ private fun ExecutiveProfileCard(
                     )
                     Spacer(modifier = Modifier.width(5.dp))
                     Text(
-                        text = "HABTE EXECUTIVE",
+                        text = "HARUN EXECUTIVE",
                         color = colors.goldAccent,
                         fontSize = 10.sp,
                         fontWeight = FontWeight.ExtraBold,
