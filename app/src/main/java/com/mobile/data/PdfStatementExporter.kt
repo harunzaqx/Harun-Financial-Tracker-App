@@ -49,7 +49,7 @@ object PdfStatementExporter {
 
         // Save file
         val outputDir = File(context.filesDir, "certificates").apply { mkdirs() }
-        val outputFile = File(outputDir, "Habte_Financial_Statement_${System.currentTimeMillis()}.pdf")
+        val outputFile = File(outputDir, "Harun_Financial_Statement_${System.currentTimeMillis()}.pdf")
         FileOutputStream(outputFile).use { out ->
             document.writeTo(out)
         }
@@ -165,7 +165,7 @@ object PdfStatementExporter {
             isAntiAlias = true
         }
 
-        canvas.drawText("HABTE ሀብቴ", 40f, 55f, textWhiteBold)
+        canvas.drawText("HARUN ሀሩን", 40f, 55f, textWhiteBold)
         canvas.drawText("PERSONAL FINANCIAL STATEMENT", 40f, 75f, textWhiteSmall)
         canvas.drawText("Statement Period: $period", 40f, 95f, textWhiteSmall)
 
