@@ -150,7 +150,7 @@ fun ProfileScreen(
     // Stable Habte Account UID based on name hash
     val userHabteId = remember(savedName) {
         val hash = (savedName.hashCode().toLong() and 0xFFFFFFFFL) % 900000L + 100000L
-        "HBT-ET-$hash"
+        "HRN-ET-$hash"
     }
 
     Column(
