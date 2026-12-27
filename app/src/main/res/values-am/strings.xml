@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">ሀብቴ</string>
+    <string name="app_name">ሀሩን</string>
     <string name="widget_spending_digest_title">ሳምንታዊ የወጪ ዳሰሳ</string>
     <string name="widget_spending_digest_desc">የሳምንቱ የበጀት ሂደት እና የዛሬው ወጪ በጨረፍታ</string>
     <string name="widget_net_worth_title">የሀብት እና የፋይናንስ ሁኔታ</string>
