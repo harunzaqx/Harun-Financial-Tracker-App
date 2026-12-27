@@ -194,7 +194,7 @@ private val ONBOARDING_PAGES = listOf(
 
 /**
  * Premium Ethiopian Fintech Onboarding Screen.
- * Provides a structured, responsive, and beautifully choreographed introduction to Habte.
+ * Provides a structured, responsive, and beautifully choreographed introduction to Harun.
  */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
