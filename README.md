@@ -71,4 +71,4 @@ Contributions are welcome! If you have suggestions for new SMS parsers for Ethio
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
-*Created by [Fitsumhub](https://github.com/Harun-zaqx)*
+*Created by [Harun](https://github.com/Harunzaqx)*
