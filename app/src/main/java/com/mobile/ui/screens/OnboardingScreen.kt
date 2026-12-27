@@ -143,9 +143,9 @@ private data class OnboardingPageData(
 
 private val ONBOARDING_PAGES = listOf(
     OnboardingPageData(
-        title = "Welcome to Habte",
+        title = "Welcome to Harun",
         subtitle = "Your intelligent companion for personal wealth and financial clarity.",
-        amharicTagline = "እንኳን ወደ ሀብተ በደህና መጡ — አስተማማኝ የፋይናንስ አጋርዎ",
+        amharicTagline = "እንኳን ወደ ሀሩን በደህና መጡ — አስተማማኝ የፋይናንስ አጋርዎ",
         heroIcon = Icons.Default.AccountBalanceWallet,
         satelliteIcons = listOf(
             Icons.Default.AccountBalance,
