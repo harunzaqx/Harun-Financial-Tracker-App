@@ -269,7 +269,7 @@ class MainActivity : AppCompatActivity() {
                 })
 
             val promptInfo = BiometricPrompt.PromptInfo.Builder()
-                .setTitle("Biometric login for Habte")
+                .setTitle("Biometric login for Harun")
                 .setSubtitle("Log in using your biometric credential")
                 .setNegativeButtonText("Use account password")
                 .build()
