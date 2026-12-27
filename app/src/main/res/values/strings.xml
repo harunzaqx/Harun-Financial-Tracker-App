@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Habte - Personal Finance</string>
+    <string name="app_name">Harun Finance</string>
     <string name="widget_spending_digest_title">Weekly Spending Digest</string>
     <string name="widget_spending_digest_desc">Live weekly budget progress and today\'s total outflow at a glance.</string>
     <string name="widget_net_worth_title">Net Worth &amp; Financial Health</string>
